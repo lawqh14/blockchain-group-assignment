@@ -1,0 +1,3 @@
+{
+  "/api/get-inventory": "pages/api/get-inventory.js"
+}
